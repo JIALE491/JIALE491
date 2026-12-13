@@ -1,4 +1,8 @@
-## Hi there 👋
+I'm interested in how models behave once they meet real data: distribution shift, rare events, and the gap between a good backtest and a good decision. I like work that needs both statistical rigour and solid engineering, where getting the uncertainty right matters as much as getting the prediction right.
+
+Lately I've been spending more time with markets, where those questions are hardest and the feedback is least forgiving.
+
+Talk to me about time-series modelling, model evaluation, market microstructure, ML systems, agentic workflows etc.
 
 <!--
 **JIALE491/JIALE491** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
